@@ -1,0 +1,132 @@
+
+
+
+.portfolio-header{
+   font-family: "Inter", sans-serif;
+   font-weight: 400;
+   font-size: 20px;
+   line-height: 22px;
+   /* color: black; */
+}
+.project-header{
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-size: 60px;
+    color: #4C2CC0;
+}
+.protfolio-div{
+    max-width: 1350px;
+    margin: auto;
+    text-align: center;
+    margin-top: 44px;
+}
+.project-paragraph{
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 400;
+    width: 84%;
+    margin: auto;
+}
+.project-image-div{
+    position: relative;
+    margin-top: 85px;
+
+}
+.project-second-img{
+    position: absolute;
+    bottom: 10%;
+    left: 20%;
+}
+.project-first-img{
+    /* position: absolute; */
+    
+}
+.project-three-img{
+    position: absolute;
+    bottom: 10%;
+    right: 20%;
+}
+.project-icon-section{
+    display: flex;
+    width: fit-content;
+    gap: 20px;
+    position: relative;
+    left: 80%;
+    margin-top: 40px;
+}
+
+@media screen and (max-width:600px){
+    .photo-section{
+        width: 90%;
+    }
+    .contact-header{
+    font-size: 40px;
+    line-height: 40px;
+    margin-bottom: 10px;
+    }
+
+    .project-paragraph{
+        font-size: 16px;
+    }
+    .project-header{
+        font-size: 40px;
+    }
+    .project-second-img{
+        width: 50%;
+        position: absolute;
+        left: 8%;
+        bottom: 15%;
+    }
+    .project-first-img{
+    /* position: absolute; */
+    width: 50%;
+    
+}
+.project-three-img{
+    position: absolute;
+    bottom: 15%;
+    right: 8%;
+    width: 50%;
+}
+.project-icon-section{
+    position: relative;
+    left: 30%;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+}
+@media (min-width:768px) and (max-width:1300px){
+    .project-three-img{
+    position: absolute;
+    right: 7%;
+}
+.project-second-img{
+    position: absolute;
+    left: 7%;
+}
+.project-icon-section{
+    position: relative;
+    left: 40%;
+    margin-top: 70px;
+}
+}
+
+@media (min-width:1080px) and (max-width:12080px){
+  .project-three-img{
+    position: absolute;
+    right: 20%;
+}
+.project-second-img{
+    position: absolute;
+    left: 20%;
+}
+ .project-icon-section{
+    position: relative;
+    /* left: 45%; */
+    margin-bottom: 40px;
+ }
+
+}
+
+

@@ -1,0 +1,165 @@
+.email{
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 22px;
+}
+.contact-header{
+    font-family: "Inter", sans-serif;
+    font-size: 60px;
+    line-height: 62px;
+    font-weight: 800;
+    color: #4C2CC0;
+    margin-top: 6px;
+}
+.email-info-section{
+    text-align: center;
+    margin-top: 41px;
+}
+.media-section{
+    max-width: 700px;
+    margin: auto;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.meadia-header{
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+}
+.Jozuu-world{
+   font-family: "Inter", sans-serif;
+   font-weight: 400;
+   font-size: 20px;
+   line-height: 22px;
+}
+.photo-section{
+    display: flex;
+    max-width: 1250px;
+    margin: auto;
+    justify-content: space-between;
+    margin-top: 104px;
+}
+.designer{
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 30px;
+    margin: 0;
+    width: fit-content;
+    position: relative;
+    left: 78%;
+    margin-bottom: 21px;
+    }
+
+    .llamo{
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    font-size: 28px;
+    line-height: 30px;
+    margin: 0;
+    width: fit-content;
+    position: relative;
+    left: 78%;
+    margin-top: 175px;
+   
+    }
+
+
+
+@media screen and (max-width:600px){
+     .photo-section{
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.media-section{
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.designer{
+    font-family: "Inter", sans-serif;
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 30px;
+    margin: 0;
+    width: fit-content;
+    position: relative;
+    left: 28%;
+    margin-bottom: 20px;
+}
+.llamo{
+    position: relative;
+    left: 28%;
+    margin-top: 20px;
+}
+.contact-header{
+    font-size: 40px;
+    margin-bottom: 10px;
+    line-height: 40px;
+}
+.meadia-header{
+    font-size: 16px;
+}
+}
+
+@media (min-width:768px) and (max-width:1300px){
+.photo-section{
+    width: 90%;
+    justify-content: space-between;
+}
+.media-section {
+    width: 70%;
+}
+.insta{
+  width: 70%;
+}
+.llamo{
+  position: relative;
+  left: 70%;
+  text-align: center;
+  margin: 0;
+  margin-top: 80px;
+  /* margin-top: 25px; */
+}
+.designer{
+    position: relative;
+    left: 70%;
+    margin: 0;
+    
+    text-align: center
+    /* margin-bottom: 25px; */
+}
+}
+
+
+@media (min-width:1080px) and (max-width:1280px){
+  .photo-section{
+    width: 90%;
+    justify-content: space-between;
+    
+}   
+.insta{
+  width: 100%;
+}  
+.designer{
+    position: relative;
+    left: 80%;
+    margin: 0;
+    
+    text-align: center
+    /* margin-bottom: 25px; */
+} 
+.llamo{
+  position: relative;
+  left: 80%;
+  text-align: center;
+  margin: 0;
+  margin-top: 50px;
+  /* margin-top: 25px; */
+}
+}
